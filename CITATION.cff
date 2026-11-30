@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the version of the proof and certificate that you used."
+type: software
+title: "Locked pentomino tilings of arbitrarily large squares and rectangles"
+authors:
+  - name: "slowjamz66"
+    website: "https://github.com/slowjamz66"
+version: "1.0.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/slowjamz66/locked-pentomino-rectangles"
+url: "https://github.com/slowjamz66/locked-pentomino-rectangles/releases/tag/v1.0.0"
+abstract: >-
+  Every rectangle of dimensions (60 + 10r) by (60 + 10s), for nonnegative r
+  and s, admits a nondegenerate locked pentomino tiling. A finite seed
+  certificate, two repeatable bands, and a Lean 4 proof establish the family.
+keywords:
+  - pentomino
+  - polyomino tilings
+  - recombination
+  - formal verification
+license: MIT
+references:
+  - type: article
+    title: "Locked Polyomino Tilings"
+    authors:
+      - family-names: "Tucker-Foltz"
+        given-names: "Jamie"
+    url: "https://arxiv.org/abs/2307.15996v5"
+    year: 2026
